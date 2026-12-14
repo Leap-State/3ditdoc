@@ -149,9 +149,9 @@
         <li><strong>Exclusão total:</strong> O usuário pode apagar permanentemente todos os dados salvos a qualquer momento utilizando o botão <em>"Apagar todos os dados"</em> dentro do aplicativo ou desinstalando o aplicativo.</li>
       </ul>
 
-      <h3>1.3. Permissões do Dispositivo</h3>
+      <h3>1.3. Permissões e Serviços do Dispositivo</h3>
       <ul>
-        <li><strong>Câmera:</strong> Utilizada apenas quando o usuário aciona voluntariamente a função de digitalização de documentos físicos. As imagens são convertidas localmente em PDF e não são compartilhadas com terceiros.</li>
+        <li><strong>Digitalização de Documentos (Câmera via Google ML Kit):</strong> Ao acionar voluntariamente a função de digitalização, o aplicativo utiliza a interface oficial local do <em>Google ML Kit Document Scanner</em> (fornecida pelo Google Play Services do próprio sistema Android). Todas as imagens são processadas exclusivamente no seu dispositivo e convertidas localmente em PDF, sem envio de fotos ou conteúdo documental para servidores externos. O Google Play Services pode coletar apenas métricas técnicas anônimas de desempenho e estabilidade da ferramenta.</li>
         <li><strong>Biometria e Credenciais do Aparelho:</strong> Caso o usuário ative o bloqueio de tela do aplicativo, o 3ditdoc utiliza exclusivamente a interface oficial do sistema Android (<em>BiometricPrompt</em>). O aplicativo não coleta, não lê e não armazena impressões digitais, reconhecimento facial, PIN ou senhas do dispositivo.</li>
         <li><strong>Armazenamento / Seleção de Arquivos:</strong> Utilizado apenas para abrir os arquivos escolhidos pelo usuário e salvar os documentos exportados no local indicado por ele.</li>
       </ul>
@@ -209,9 +209,9 @@
         <li><strong>Complete deletion:</strong> Users can permanently erase all saved data at any time using the <em>"Delete all data"</em> button inside the app or by uninstalling the application.</li>
       </ul>
 
-      <h3>1.3. Device Permissions</h3>
+      <h3>1.3. Device Permissions and Services</h3>
       <ul>
-        <li><strong>Camera:</strong> Used solely when the user voluntarily initiates the physical document scanning feature. Captured images are converted locally into PDF format and are never shared with third parties.</li>
+        <li><strong>Document Scanning (Camera via Google ML Kit):</strong> When the user voluntarily initiates the scanning feature, the app launches the official on-device <em>Google ML Kit Document Scanner</em> interface (provided by Android's Google Play Services). All images are processed strictly on your device and converted locally into PDF format, with zero photos or document contents sent to external servers. Google Play Services may collect only anonymous technical performance and crash diagnostics for the scanner module.</li>
         <li><strong>Biometrics and Device Credentials:</strong> If the user enables the app's screen lock, 3ditdoc uses strictly the official Android system interface (<em>BiometricPrompt</em>). The app does not collect, read, or store fingerprints, facial recognition data, PINs, or device passwords.</li>
         <li><strong>Storage / File Picker:</strong> Used strictly to open files selected by the user and save exported documents to the user's chosen location.</li>
       </ul>
