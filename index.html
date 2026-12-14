@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política de Privacidade e Termos de Uso - 3ditdoc (LeapState)</title>
+  <title>Política de Privacidade e Termos de Uso | Privacy Policy & Terms - 3ditdoc (LeapState)</title>
   <style>
     :root {
       --bg: #121212;
@@ -12,6 +12,7 @@
       --muted: #a0a0a0;
       --accent: #64b5f6;
       --border: #333333;
+      --btn-bg: #2a2a2a;
     }
     * {
       box-sizing: border-box;
@@ -32,6 +33,32 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 32px;
+    }
+    .lang-bar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .lang-btn {
+      background-color: var(--btn-bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .lang-btn:hover {
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .lang-btn.active {
+      background-color: rgba(100, 181, 246, 0.15);
+      color: var(--accent);
+      border-color: var(--accent);
     }
     h1 {
       font-size: 1.8rem;
@@ -87,66 +114,167 @@
       font-size: 0.88rem;
       color: var(--muted);
     }
+    .hidden {
+      display: none;
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>Política de Privacidade e Termos de Uso</h1>
-    <span class="updated">Aplicativo: <strong>3ditdoc</strong> | Desenvolvedor: <strong>LeapState</strong> | Última atualização: 14 de dezembro de 2026</span>
-
-    <div class="highlight-box">
-      <strong>Resumo direto:</strong> O <strong>3ditdoc</strong>, desenvolvido por <strong>LeapState</strong>, funciona de forma 100% local (offline) no seu dispositivo. Não possuímos servidores próprios, não exigimos criação de conta, não exibimos anúncios e não enviamos seus documentos, assinaturas ou dados pessoais para a nuvem.
+    <div class="lang-bar">
+      <button id="btn-pt" class="lang-btn active" onclick="setLang('pt')">Português (BR)</button>
+      <button id="btn-en" class="lang-btn" onclick="setLang('en')">English (EN)</button>
     </div>
 
-    <h2>1. Política de Privacidade (Conformidade com a LGPD)</h2>
-    <p>Esta Política descreve como as informações são tratadas durante o uso do aplicativo <strong>3ditdoc</strong>, disponibilizado por <strong>LeapState</strong>, em conformidade com a Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018).</p>
+    <!-- CONTEÚDO EM PORTUGUÊS -->
+    <div id="content-pt">
+      <h1>Política de Privacidade e Termos de Uso</h1>
+      <span class="updated">Aplicativo: <strong>3ditdoc</strong> | Desenvolvedor: <strong>LeapState</strong> | Última atualização: 14 de dezembro de 2026</span>
 
-    <h3>1.1. Processamento Local de Documentos</h3>
-    <p>Todos os arquivos PDF, imagens digitalizadas, assinaturas manuscritas, carimbos, tarjas de privacidade e documentos criados em branco são processados exclusivamente na memória interna do seu aparelho. Nenhum arquivo é enviado, armazenado ou analisado por servidores externos ou inteligência artificial generativa.</p>
+      <div class="highlight-box">
+        <strong>Resumo direto:</strong> O <strong>3ditdoc</strong>, desenvolvido por <strong>LeapState</strong>, funciona de forma 100% local (offline) no seu dispositivo. Não possuímos servidores próprios, não exigimos criação de conta, não exibimos anúncios e não enviamos seus documentos, assinaturas ou dados pessoais para a nuvem.
+      </div>
 
-    <h3>1.2. Gaveta Personalizável de Dados Rápidos</h3>
-    <ul>
-      <li>O usuário pode cadastrar opcionalmente textos frequentes (como nome, CPF, endereço ou dados profissionais) na Gaveta de Dados para agilizar o preenchimento de documentos.</li>
-      <li>Esses dados são armazenados <strong>exclusivamente no próprio dispositivo</strong>, protegidos por criptografia nativa do sistema operacional (<em>Android Keystore / EncryptedSharedPreferences</em>).</li>
-      <li><strong>LeapState</strong> não tem acesso ao conteúdo inserido na Gaveta.</li>
-      <li><strong>Exclusão total:</strong> O usuário pode apagar permanentemente todos os dados salvos a qualquer momento utilizando o botão <em>"Apagar todos os dados"</em> dentro do aplicativo ou desinstalando o aplicativo.</li>
-    </ul>
+      <h2>1. Política de Privacidade (Conformidade com a LGPD)</h2>
+      <p>Esta Política descreve como as informações são tratadas durante o uso do aplicativo <strong>3ditdoc</strong>, disponibilizado por <strong>LeapState</strong>, em conformidade com a Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018).</p>
 
-    <h3>1.3. Permissões do Dispositivo</h3>
-    <ul>
-      <li><strong>Câmera:</strong> Utilizada apenas quando o usuário aciona voluntariamente a função de digitalização de documentos físicos. As imagens são convertidas localmente em PDF e não são compartilhadas com terceiros.</li>
-      <li><strong>Biometria e Credenciais do Aparelho:</strong> Caso o usuário ative o bloqueio de tela do aplicativo, o 3ditdoc utiliza exclusivamente a interface oficial do sistema Android (<em>BiometricPrompt</em>). O aplicativo não coleta, não lê e não armazena impressões digitais, reconhecimento facial, PIN ou senhas do dispositivo.</li>
-      <li><strong>Armazenamento / Seleção de Arquivos:</strong> Utilizado apenas para abrir os arquivos escolhidos pelo usuário e salvar os documentos exportados no local indicado por ele.</li>
-    </ul>
+      <h3>1.1. Processamento Local de Documentos</h3>
+      <p>Todos os arquivos PDF, imagens digitalizadas, assinaturas manuscritas, carimbos, tarjas de privacidade e documentos criados em branco são processados exclusivamente na memória interna do seu aparelho. Nenhum arquivo é enviado, armazenado ou analisado por servidores externos ou inteligência artificial generativa.</p>
 
-    <h3>1.4. Dados de Assinatura e Pagamento (Google Play Billing)</h3>
-    <p>Para gerenciar o período de avaliação gratuita e a assinatura mensal, o aplicativo integra a biblioteca oficial <strong>Google Play Billing</strong>. <strong>LeapState</strong> não recebe nem armazena números de cartão de crédito ou dados bancários do usuário; apenas recebe do Google Play a confirmação anônima de status da assinatura (ativa, em teste ou expirada) vinculada à conta Google do dispositivo.</p>
+      <h3>1.2. Gaveta Personalizável de Dados Rápidos</h3>
+      <ul>
+        <li>O usuário pode cadastrar opcionalmente textos frequentes (como nome, CPF, endereço ou dados profissionais) na Gaveta de Dados para agilizar o preenchimento de documentos.</li>
+        <li>Esses dados são armazenados <strong>exclusivamente no próprio dispositivo</strong>, protegidos por criptografia nativa do sistema operacional (<em>Android Keystore / EncryptedSharedPreferences</em>).</li>
+        <li><strong>LeapState</strong> não tem acesso ao conteúdo inserido na Gaveta.</li>
+        <li><strong>Exclusão total:</strong> O usuário pode apagar permanentemente todos os dados salvos a qualquer momento utilizando o botão <em>"Apagar todos os dados"</em> dentro do aplicativo ou desinstalando o aplicativo.</li>
+      </ul>
 
-    <h2>2. Termos de Uso e Assinatura</h2>
+      <h3>1.3. Permissões do Dispositivo</h3>
+      <ul>
+        <li><strong>Câmera:</strong> Utilizada apenas quando o usuário aciona voluntariamente a função de digitalização de documentos físicos. As imagens são convertidas localmente em PDF e não são compartilhadas com terceiros.</li>
+        <li><strong>Biometria e Credenciais do Aparelho:</strong> Caso o usuário ative o bloqueio de tela do aplicativo, o 3ditdoc utiliza exclusivamente a interface oficial do sistema Android (<em>BiometricPrompt</em>). O aplicativo não coleta, não lê e não armazena impressões digitais, reconhecimento facial, PIN ou senhas do dispositivo.</li>
+        <li><strong>Armazenamento / Seleção de Arquivos:</strong> Utilizado apenas para abrir os arquivos escolhidos pelo usuário e salvar os documentos exportados no local indicado por ele.</li>
+      </ul>
 
-    <h3>2.1. Licença de Uso</h3>
-    <p>Ao instalar e utilizar o <strong>3ditdoc</strong>, você recebe uma licença pessoal, não exclusiva e intransferível concedida por <strong>LeapState</strong> para editar, assinar, digitalizar e organizar documentos PDF para fins pessoais ou profissionais lícitos.</p>
+      <h3>1.4. Dados de Assinatura e Pagamento (Google Play Billing)</h3>
+      <p>Para gerenciar o período de avaliação gratuita e a assinatura mensal, o aplicativo integra a biblioteca oficial <strong>Google Play Billing</strong>. <strong>LeapState</strong> não recebe nem armazena números de cartão de crédito ou dados bancários do usuário; apenas recebe do Google Play a confirmação anônima de status da assinatura (ativa, em teste ou expirada) vinculada à conta Google do dispositivo.</p>
 
-    <h3>2.2. Período Gratuito e Assinatura Mensal</h3>
-    <ul>
-      <li><strong>Primeiros 30 dias livres no aplicativo:</strong> Novos usuários têm acesso integral às funcionalidades do aplicativo gratuitamente por 30 (trinta) dias corridos a partir da primeira abertura, sem necessidade de cadastro de cartão.</li>
-      <li><strong>Período adicional e assinatura via Google Play:</strong> Após os 30 dias iniciais, o usuário poderá ativar a assinatura mensal através do Google Play (com oferta adicional de 30 dias gratuitos, quando elegível pela conta Google), passando posteriormente ao valor de <strong>R$ 5,00/mês</strong> (ou o equivalente convertido automaticamente pelo Google Play na moeda local do país).</li>
-      <li><strong>Renovação e Cancelamento:</strong> A assinatura é renovada automaticamente pela Google Play Store, podendo ser cancelada a qualquer momento nas configurações de <em>Pagamentos e assinaturas</em> da sua conta Google Play, sem multa. Após o cancelamento, o acesso permanece ativo até o encerramento do ciclo já pago.</li>
-    </ul>
+      <h2>2. Termos de Uso e Assinatura</h2>
 
-    <h3>2.3. Reembolsos e Direito de Arrependimento</h3>
-    <p>Solicitações de reembolso seguem as políticas oficiais da Google Play Store e o Código de Defesa do Consumidor (art. 49 da Lei nº 8.078/1990). Caso ocorra qualquer falha técnica ou cobrança indevida, o usuário poderá solicitar o estorno diretamente pela Google Play Store ou entrar em contato com o suporte informando o ID do pedido (<code>GPA.xxxx-xxxx-xxxx-xxxx</code>).</p>
+      <h3>2.1. Licença de Uso</h3>
+      <p>Ao instalar e utilizar o <strong>3ditdoc</strong>, você recebe uma licença pessoal, não exclusiva e intransferível concedida por <strong>LeapState</strong> para editar, assinar, digitalizar e organizar documentos PDF para fins pessoais ou profissionais lícitos.</p>
 
-    <h3>2.4. Responsabilidade sobre os Documentos</h3>
-    <p>O <strong>3ditdoc</strong> é uma ferramenta de edição visual e organização local. Cabe exclusivamente ao usuário conferir a exatidão das informações inseridas, realizar cópias de segurança de seus arquivos importantes e verificar a validade jurídica específica exigida por cada destinatário ou órgão público para documentos assinados eletronicamente.</p>
+      <h3>2.2. Período Gratuito e Assinatura Mensal</h3>
+      <ul>
+        <li><strong>Primeiros 30 dias livres no aplicativo:</strong> Novos usuários têm acesso integral às funcionalidades do aplicativo gratuitamente por 30 (trinta) dias corridos a partir da primeira abertura, sem necessidade de cadastro de cartão.</li>
+        <li><strong>Período adicional e assinatura via Google Play:</strong> Após os 30 dias iniciais, o usuário poderá ativar a assinatura mensal através do Google Play (com oferta adicional de 30 dias gratuitos, quando elegível pela conta Google), passando posteriormente ao valor de <strong>R$ 5,00/mês</strong> (ou o equivalente convertido automaticamente pelo Google Play na moeda local do país).</li>
+        <li><strong>Renovação e Cancelamento:</strong> A assinatura é renovada automaticamente pela Google Play Store, podendo ser cancelada a qualquer momento nas configurações de <em>Pagamentos e assinaturas</em> da sua conta Google Play, sem multa. Após o cancelamento, o acesso permanece ativo até o encerramento do ciclo já pago.</li>
+      </ul>
 
-    <h2>3. Contato e Suporte</h2>
-    <p>Para dúvidas sobre privacidade, suporte técnico ou solicitações relacionadas à sua assinatura, entre em contato com o desenvolvedor <strong>LeapState</strong> pelo e-mail oficial de suporte:</p>
-    <p><strong>E-mail:</strong> <a href="mailto:leapstate@protonmail.com">leapstate@protonmail.com</a></p>
+      <h3>2.3. Reembolsos e Direito de Arrependimento</h3>
+      <p>Solicitações de reembolso seguem as políticas oficiais da Google Play Store e o Código de Defesa do Consumidor (art. 49 da Lei nº 8.078/1990). Caso ocorra qualquer falha técnica ou cobrança indevida, o usuário poderá solicitar o estorno diretamente pela Google Play Store ou entrar em contato com o suporte informando o ID do pedido (<code>GPA.xxxx-xxxx-xxxx-xxxx</code>).</p>
 
-    <footer>
-      &copy; 2026 LeapState — 3ditdoc. Todos os direitos reservados.
-    </footer>
+      <h3>2.4. Responsabilidade sobre os Documentos</h3>
+      <p>O <strong>3ditdoc</strong> é uma ferramenta de edição visual e organização local. Cabe exclusivamente ao usuário conferir a exatidão das informações inseridas, realizar cópias de segurança de seus arquivos importantes e verificar a validade jurídica específica exigida por cada destinatário ou órgão público para documentos assinados eletronicamente.</p>
+
+      <h2>3. Contato e Suporte</h2>
+      <p>Para dúvidas sobre privacidade, suporte técnico ou solicitações relacionadas à sua assinatura, entre em contato com o desenvolvedor <strong>LeapState</strong> pelo e-mail oficial de suporte:</p>
+      <p><strong>E-mail:</strong> <a href="mailto:leapstate@protonmail.com">leapstate@protonmail.com</a></p>
+
+      <footer>
+        &copy; 2026 LeapState — 3ditdoc. Todos os direitos reservados.
+      </footer>
+    </div>
+
+    <!-- CONTENT IN ENGLISH -->
+    <div id="content-en" class="hidden">
+      <h1>Privacy Policy and Terms of Use</h1>
+      <span class="updated">Application: <strong>3ditdoc</strong> | Developer: <strong>LeapState</strong> | Last updated: December 14, 2026</span>
+
+      <div class="highlight-box">
+        <strong>Direct summary:</strong> <strong>3ditdoc</strong>, developed by <strong>LeapState</strong>, operates 100% locally (offline) on your device. We do not operate proprietary servers, do not require account registration, do not display ads, and never upload your documents, signatures, or personal data to the cloud.
+      </div>
+
+      <h2>1. Privacy Policy</h2>
+      <p>This Policy describes how information is handled while using the <strong>3ditdoc</strong> application, provided by <strong>LeapState</strong>, in compliance with applicable data protection laws (including Brazil's LGPD – Law No. 13.709/2018).</p>
+
+      <h3>1.1. Local Document Processing</h3>
+      <p>All PDF files, scanned images, handwritten signatures, stamps, privacy redactions, and blank created documents are processed exclusively in your device's internal memory. No files are transmitted, stored, or analyzed by external servers or generative artificial intelligence.</p>
+
+      <h3>1.2. Customizable Quick-Data Drawer</h3>
+      <ul>
+        <li>Users may optionally save frequently used text snippets (such as name, tax ID, address, or professional details) in the Data Drawer to speed up document completion.</li>
+        <li>This data is stored <strong>exclusively on the device itself</strong>, protected by native operating system encryption (<em>Android Keystore / EncryptedSharedPreferences</em>).</li>
+        <li><strong>LeapState</strong> has zero access to the contents stored in the Data Drawer.</li>
+        <li><strong>Complete deletion:</strong> Users can permanently erase all saved data at any time using the <em>"Delete all data"</em> button inside the app or by uninstalling the application.</li>
+      </ul>
+
+      <h3>1.3. Device Permissions</h3>
+      <ul>
+        <li><strong>Camera:</strong> Used solely when the user voluntarily initiates the physical document scanning feature. Captured images are converted locally into PDF format and are never shared with third parties.</li>
+        <li><strong>Biometrics and Device Credentials:</strong> If the user enables the app's screen lock, 3ditdoc uses strictly the official Android system interface (<em>BiometricPrompt</em>). The app does not collect, read, or store fingerprints, facial recognition data, PINs, or device passwords.</li>
+        <li><strong>Storage / File Picker:</strong> Used strictly to open files selected by the user and save exported documents to the user's chosen location.</li>
+      </ul>
+
+      <h3>1.4. Subscription and Billing Data (Google Play Billing)</h3>
+      <p>To manage the free trial period and monthly subscription, the application integrates the official <strong>Google Play Billing</strong> library. <strong>LeapState</strong> never receives or stores credit card numbers or banking details; it only receives anonymous subscription status confirmation (active, trial, or expired) from Google Play linked to the device's Google account.</p>
+
+      <h2>2. Terms of Use and Subscription</h2>
+
+      <h3>2.1. License Grant</h3>
+      <p>By installing and using <strong>3ditdoc</strong>, <strong>LeapState</strong> grants you a personal, non-exclusive, non-transferable license to edit, sign, scan, and organize PDF documents for lawful personal or professional purposes.</p>
+
+      <h3>2.2. Free Trial Period and Monthly Subscription</h3>
+      <ul>
+        <li><strong>First 30 days free inside the app:</strong> New users have full access to all app features free of charge for 30 (thirty) consecutive days from first launch, with no credit card required.</li>
+        <li><strong>Additional trial and Google Play subscription:</strong> After the initial 30 days, users may activate the monthly subscription via Google Play (including an additional 30-day free trial offer, when eligible via their Google account), renewing thereafter at <strong>BRL 5.00/month</strong> (or the local currency equivalent automatically converted by Google Play for your country).</li>
+        <li><strong>Renewal and Cancellation:</strong> The subscription renews automatically through the Google Play Store and can be canceled at any time under <em>Payments &amp; subscriptions</em> in your Google Play account with no penalty. Upon cancellation, access remains active until the end of the current paid billing cycle.</li>
+      </ul>
+
+      <h3>2.3. Refunds</h3>
+      <p>Refund requests follow official Google Play Store policies and applicable consumer protection laws. In the event of technical issues or unintended charges, users may request a refund directly through the Google Play Store or contact support providing their order ID (<code>GPA.xxxx-xxxx-xxxx-xxxx</code>).</p>
+
+      <h3>2.4. Document Responsibility</h3>
+      <p><strong>3ditdoc</strong> is a local visual editing and organization tool. Users are solely responsible for verifying the accuracy of entered information, maintaining backups of important files, and confirming the specific legal validity requirements imposed by each recipient or public authority for electronically signed documents.</p>
+
+      <h2>3. Contact and Support</h2>
+      <p>For privacy inquiries, technical support, or subscription assistance, contact the developer <strong>LeapState</strong> via our official support email:</p>
+      <p><strong>Email:</strong> <a href="mailto:leapstate@protonmail.com">leapstate@protonmail.com</a></p>
+
+      <footer>
+        &copy; 2026 LeapState — 3ditdoc. All rights reserved.
+      </footer>
+    </div>
   </div>
+
+  <script>
+    function setLang(lang) {
+      const contentPt = document.getElementById('content-pt');
+      const contentEn = document.getElementById('content-en');
+      const btnPt = document.getElementById('btn-pt');
+      const btnEn = document.getElementById('btn-en');
+
+      if (lang === 'en') {
+        contentPt.classList.add('hidden');
+        contentEn.classList.remove('hidden');
+        btnEn.classList.add('active');
+        btnPt.classList.remove('active');
+        document.documentElement.lang = 'en';
+      } else {
+        contentEn.classList.add('hidden');
+        contentPt.classList.remove('hidden');
+        btnPt.classList.add('active');
+        btnEn.classList.remove('active');
+        document.documentElement.lang = 'pt-BR';
+      }
+    }
+
+    (function initLang() {
+      const userLang = (navigator.language || navigator.userLanguage || 'pt').toLowerCase();
+      if (!userLang.startsWith('pt')) {
+        setLang('en');
+      }
+    })();
+  </script>
 </body>
 </html>
