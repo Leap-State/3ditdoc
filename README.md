@@ -37,6 +37,8 @@ O 3ditdoc não retém nenhuma informação do usuário. Para mais detalhes, cons
 Dúvidas, sugestões ou suporte:
 * **E-mail:** [leapstate@protonmail.com](mailto:leapstate@protonmail.com)
 
+  
+Este repositório contém apenas uma versão legada (frontend antigo) do **3ditdoc** para fins de referência e portfólio. O código atual de produção e as novas funcionalidades do aplicativo são proprietários e privados. Não é permitida a cópia, modificação, redistribuição ou uso comercial sem autorização prévia.
 ---
 
 <a name="english"></a>
@@ -71,4 +73,5 @@ Questions, feedback, or support:
 
 * ## License / Licença
 
+This repository contains only a legacy version (old frontend) of **3ditdoc** for reference and portfolio purposes. The current production source code and newer application features are proprietary and private. Unauthorized copying, modification, redistribution, or commercial use is strictly prohibited.
 © 2026 LeapState. Marta Reinahardt All Rights Reserved.
