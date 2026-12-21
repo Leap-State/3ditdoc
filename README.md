@@ -68,4 +68,7 @@ Built with a single goal: to be a straightforward PDF text editor that fully res
 
 Questions, feedback, or support:
 * **Email:** [leapstate@protonmail.com](mailto:leapstate@protonmail.com)
-* 
+
+* ## License / Licença
+
+© 2026 LeapState. Marta Reinahardt All Rights Reserved.
